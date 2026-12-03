@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Runtime secrets, certificates and customer data
+locket_certs/*.key
+locket_certs/*.crt
+locket_certs/*.der
+locket_certs/*.p12
+locket_certs/*.pfx
+locket_certs/*.mobileconfig
+locket_certs/commercial_db.json
+locket_certs/last_auth.json
+locket_certs/member_since.json
+
+# Large binary assets and build artifacts
+*.apk
+*.xapk
+*.aab
+*.ipa
+*.exe
+locket_certs/assets/
+android_apk/apk_source/
+locket_certs/cloudflared.exe
+
+# Logs / OS junk
+*.log
+Thumbs.db
+.DS_Store

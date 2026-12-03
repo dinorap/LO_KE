@@ -1,0 +1,506 @@
+[
+  {
+    "id": "frame_halloween_1794035943560",
+    "name": "halloween",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_locketdio-halloween-2025-v1-1440x1440_0c56e06b_s108_sx103_sy100_ox0_oy0.png",
+    "original_url": "https://cdn.roflix.top/locketdio-halloween-2025-v1-1440x1440.png?v=20261107",
+    "placement": "below",
+    "badge": "Hot Trend",
+    "category": "holiday"
+  },
+  {
+    "id": "frame_m_a_thu_1794035908577",
+    "name": "mùa thu",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_locketdio-thanksgiving-2025_d3322903_s100_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://cdn.roflix.top/locketdio-thanksgiving-2025.png",
+    "placement": "below",
+    "badge": "Hot Trend",
+    "category": "holiday"
+  },
+  {
+    "id": "frame_locketdio_frame01_1794035889731",
+    "name": "Quốc Kì",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_locketdio-frame01_69898f40_s100_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://cdn.roflix.top/locketdio-frame01.png",
+    "placement": "below",
+    "badge": "Hot Trend",
+    "category": "holiday"
+  },
+  {
+    "id": "frame_killua_zoldyck",
+    "name": "Killua Zoldyck Anime",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_killua_zoldyck_bf97f3c6_s107_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_killua_zoldyck.png",
+    "placement": "below",
+    "badge": "Anime Hot",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_cute_teddy_bear",
+    "name": "Gấu Teddy Dễ Thương",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_cute_teddy_bear_2c102b76_s105_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_cute_teddy_bear.png",
+    "placement": "below",
+    "badge": "Cute",
+    "category": "cute"
+  },
+  {
+    "id": "frame_shin_chan_chocobi",
+    "name": "Shin Bút Chì Chocobi",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_shin_chan_chocobi_f74b5021_s107_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_shin_chan_chocobi.png",
+    "placement": "below",
+    "badge": "Hài Hước",
+    "category": "cute"
+  },
+  {
+    "id": "frame_sweet_bunny_rabbit",
+    "name": "Thỏ Trắng Ngọt Ngào",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_sweet_bunny_rabbit_72ad5e98_s106_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_sweet_bunny_rabbit.png",
+    "placement": "below",
+    "badge": "Ngọt Ngào",
+    "category": "cute"
+  },
+  {
+    "id": "frame_easter_egg_sweets",
+    "name": "Trứng Phục Sinh & Kẹo Ngọt",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_easter_egg_sweets_a196d1b4_s105_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_easter_egg_sweets.png",
+    "placement": "below",
+    "badge": "Pastel",
+    "category": "cute"
+  },
+  {
+    "id": "frame_love_yourself",
+    "name": "Hãy Yêu Bản Thân",
+    "url": "https://uplocket.io.vn/uploads/frames/frame_love_yourself.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_love_yourself.png",
+    "placement": "below",
+    "badge": "Thông Điệp",
+    "category": "cute"
+  },
+  {
+    "id": "frame_galaxy_night_sky",
+    "name": "Dải Ngân Hà Đêm",
+    "url": "https://uplocket.io.vn/uploads/frames/frame_galaxy_night_sky.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_galaxy_night_sky.png",
+    "placement": "below",
+    "badge": "Huyền Bí",
+    "category": "luxury"
+  },
+  {
+    "id": "frame_conan_detective",
+    "name": "Thám Tử Conan",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_conan_detective_8010e5e9_s104_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_conan_detective.png",
+    "placement": "below",
+    "badge": "Anime",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_celebration_balloons",
+    "name": "Bóng Bay Lễ Hội",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_celebration_balloons_d31cde43_s103_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_celebration_balloons.png",
+    "placement": "below",
+    "badge": "Tiệc Tùng",
+    "category": "holiday"
+  },
+  {
+    "id": "frame_twilight_stars",
+    "name": "Sao Chạng Vạng",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_twilight_stars_5eca2f82_s106_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_twilight_stars.png",
+    "placement": "below",
+    "badge": "Mộng Mơ",
+    "category": "luxury"
+  },
+  {
+    "id": "frame_lotso_bear",
+    "name": "Gấu Dâu Lotso",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_lotso_bear_89c35c87_s102_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_lotso_bear.png",
+    "placement": "below",
+    "badge": "Hot Trend",
+    "category": "cute"
+  },
+  {
+    "id": "frame_inferno_flame",
+    "name": "Ngọn Lửa Inferno",
+    "url": "https://uplocket.io.vn/uploads/frames/frame_inferno_flame.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_inferno_flame.png",
+    "placement": "below",
+    "badge": "Bốc Lửa",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_pink_polka_dots",
+    "name": "Nơ Hồng Chấm Bi",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_pink_polka_dots_8ee88d26_s102_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_pink_polka_dots.png",
+    "placement": "below",
+    "badge": "Công Chúa",
+    "category": "cute"
+  },
+  {
+    "id": "frame_pastel_kitten",
+    "name": "Mèo Con Pastel",
+    "url": "https://uplocket.io.vn/uploads/frames/frame_pastel_kitten.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_pastel_kitten.png",
+    "placement": "below",
+    "badge": "Mèo Yêu",
+    "category": "cute"
+  },
+  {
+    "id": "frame_cr7_ronaldo",
+    "name": "Cristiano Ronaldo CR7",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_cr7_ronaldo_b80689cb_s101_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_cr7_ronaldo.png",
+    "placement": "below",
+    "badge": "Huyền Thoại",
+    "category": "luxury"
+  },
+  {
+    "id": "frame_manga_lightning_power",
+    "name": "Bá Khí Sấm Sét",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_manga_lightning_power_27ec4c89_s102_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_manga_lightning_power.png",
+    "placement": "below",
+    "badge": "Chiến Binh",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_sao_kirito_asuna_pastel",
+    "name": "SAO Kirito & Asuna Pastel",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_sao_kirito_asuna_pastel_002acd2b_s104_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_sao_kirito_asuna_pastel.png",
+    "placement": "below",
+    "badge": "Anime",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_pompompurin_golden",
+    "name": "Pompompurin Vàng Dễ Thương",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_pompompurin_golden_84de67ca_s104_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_pompompurin_golden.png",
+    "placement": "below",
+    "badge": "Sanrio",
+    "category": "cute"
+  },
+  {
+    "id": "frame_chiikawa_white_friends",
+    "name": "Chiikawa & Những Người Bạn",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_chiikawa_white_friends_481b9777_s103_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_chiikawa_white_friends.png",
+    "placement": "below",
+    "badge": "Kawaii",
+    "category": "cute"
+  },
+  {
+    "id": "frame_halloween_pumpkin_night",
+    "name": "Halloween Bí Ngô Dạ Tiệc",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_halloween_pumpkin_night_954f9a25_s105_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_halloween_pumpkin_night.png",
+    "placement": "below",
+    "badge": "Halloween",
+    "category": "holiday"
+  },
+  {
+    "id": "frame_kuromi_purple_star",
+    "name": "Kuromi Tím Cá Tính",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_kuromi_purple_star_29d48607_s104_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_kuromi_purple_star.png",
+    "placement": "below",
+    "badge": "Sanrio Hot",
+    "category": "cute"
+  },
+  {
+    "id": "frame_keroppi_green_lily",
+    "name": "Keroppi Ếch Xanh Vui Nhộn",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_keroppi_green_lily_a519dfef_s105_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_keroppi_green_lily.png",
+    "placement": "below",
+    "badge": "Sanrio",
+    "category": "cute"
+  },
+  {
+    "id": "frame_pochacco_blue_sky",
+    "name": "Pochacco Chó Đốm Xanh",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_pochacco_blue_sky_dd04d5a6_s103_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_pochacco_blue_sky.png",
+    "placement": "below",
+    "badge": "Sanrio",
+    "category": "cute"
+  },
+  {
+    "id": "frame_hachiware_blue_cat",
+    "name": "Hachiware Xanh Lam Chiikawa",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_hachiware_blue_cat_062a25ed_s103_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_hachiware_blue_cat.png",
+    "placement": "below",
+    "badge": "Chiikawa",
+    "category": "cute"
+  },
+  {
+    "id": "frame_conan_kaito_kid_night",
+    "name": "Conan & Kaito Kid",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_conan_kaito_kid_night_6feed9cf_s105_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_conan_kaito_kid_night.png",
+    "placement": "below",
+    "badge": "Anime Hot",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_doraemon_nobita_friends",
+    "name": "Doraemon & Đội Bạn Tuổi Thơ",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_doraemon_nobita_friends_850baa37_s102_sx99_sy103_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_doraemon_nobita_friends.png",
+    "placement": "below",
+    "badge": "Tuổi Thơ",
+    "category": "cute"
+  },
+  {
+    "id": "frame_kuromi_halloween_witch",
+    "name": "Kuromi Phù Thủy Halloween",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_kuromi_halloween_witch_ac097999_s104_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_kuromi_halloween_witch.png",
+    "placement": "below",
+    "badge": "Halloween",
+    "category": "holiday"
+  },
+  {
+    "id": "frame_shin_chan_expressions",
+    "name": "Shin Biểu Cảm Vui Nhộn",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_shin_chan_expressions_14b9a727_s101_sx100_sy105_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_shin_chan_expressions.png",
+    "placement": "below",
+    "badge": "Hài Hước",
+    "category": "cute"
+  },
+  {
+    "id": "frame_keroppi_lotus_pond",
+    "name": "Keroppi Vườn Sen Xanh",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_keroppi_lotus_pond_0d48e9bc_s103_sx100_sy102_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_keroppi_lotus_pond.png",
+    "placement": "below",
+    "badge": "Cute",
+    "category": "cute"
+  },
+  {
+    "id": "frame_demon_slayer_tanjiro_nezuko",
+    "name": "Kimetsu Tanjiro & Nezuko",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_demon_slayer_tanjiro_nezuko_ab5dbfe1_s101_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_demon_slayer_tanjiro_nezuko.png",
+    "placement": "below",
+    "badge": "Kimetsu",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_cinnamoroll_pastel_clouds",
+    "name": "Cinnamoroll Mây Trời Pastel",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_cinnamoroll_pastel_clouds_b66efbb1_s103_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_cinnamoroll_pastel_clouds.png",
+    "placement": "below",
+    "badge": "Pastel",
+    "category": "cute"
+  },
+  {
+    "id": "frame_gojo_satoru_limitless",
+    "name": "Gojo Satoru Vô Hạ Hạn",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_gojo_satoru_limitless_9c88220c_s105_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_gojo_satoru_limitless.png",
+    "placement": "below",
+    "badge": "Jujutsu Hot",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_usagi_chiikawa_yaha",
+    "name": "Thỏ Vàng Usagi Chiikawa",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_usagi_chiikawa_yaha_d0aacd5a_s103_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_usagi_chiikawa_yaha.png",
+    "placement": "below",
+    "badge": "Chiikawa",
+    "category": "cute"
+  },
+  {
+    "id": "frame_sao_kirito_asuna_duel",
+    "name": "SAO Song Kiếm Hợp Bích",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_sao_kirito_asuna_duel_1a689441_s104_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_sao_kirito_asuna_duel.png",
+    "placement": "below",
+    "badge": "SAO Hot",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_zenitsu_thunder_clap",
+    "name": "Zenitsu Hơi Thở Của Sấm",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_zenitsu_thunder_clap_2241be98_s102_sx100_sy104_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_zenitsu_thunder_clap.png",
+    "placement": "below",
+    "badge": "Kimetsu Hot",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_one_piece_luffy_gear5",
+    "name": "Luffy Gear 5 One Piece",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_one_piece_luffy_gear5_4600cdef_s105_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_one_piece_luffy_gear5.png",
+    "placement": "below",
+    "badge": "One Piece Hot",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_pororo_penguin_friends",
+    "name": "Pororo & Những Người Bạn",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_pororo_penguin_friends_d2fb65c6_s106_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_pororo_penguin_friends.png",
+    "placement": "below",
+    "badge": "Cute",
+    "category": "cute"
+  },
+  {
+    "id": "frame_sanrio_all_stars_wreath",
+    "name": "Sanrio All Stars Hội Ngộ",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_sanrio_all_stars_wreath_704dd492_s106_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_sanrio_all_stars_wreath.png",
+    "placement": "below",
+    "badge": "Sanrio VIP",
+    "category": "cute"
+  },
+  {
+    "id": "frame_doraemon_golden_bell",
+    "name": "Doraemon Chuông Vàng",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_doraemon_golden_bell_b5c7e79f_s107_sx101_sy101_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_doraemon_golden_bell.png",
+    "placement": "below",
+    "badge": "Tuổi Thơ",
+    "category": "cute"
+  },
+  {
+    "id": "frame_kitty_kuromi_strawberry_pink",
+    "name": "Kitty & Kuromi Dâu Hồng",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_kitty_kuromi_strawberry_pink_2486a2ba_s105_sx102_sy103_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_kitty_kuromi_strawberry_pink.png",
+    "placement": "below",
+    "badge": "Sweet Pink",
+    "category": "cute"
+  },
+  {
+    "id": "frame_cinnamoroll_blue_ribbon",
+    "name": "Cinnamoroll Nơ Xanh Biển",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_cinnamoroll_blue_ribbon_c2c6d8ea_s105_sx102_sy102_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_cinnamoroll_blue_ribbon.png",
+    "placement": "below",
+    "badge": "Pastel",
+    "category": "cute"
+  },
+  {
+    "id": "frame_pompompurin_joyful_yellow",
+    "name": "Pompompurin Vàng Tươi",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_pompompurin_joyful_yellow_d9bd2802_s107_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_pompompurin_joyful_yellow.png",
+    "placement": "below",
+    "badge": "Cute",
+    "category": "cute"
+  },
+  {
+    "id": "frame_smurfs_mushroom_village",
+    "name": "Xì Trum Làng Nấm Đỏ",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_smurfs_mushroom_village_174d787b_s106_sx99_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_smurfs_mushroom_village.png",
+    "placement": "below",
+    "badge": "Hoạt Hình",
+    "category": "cute"
+  },
+  {
+    "id": "frame_merry_christmas_santa_bells",
+    "name": "Giáng Sinh Noel Ấm Áp",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_merry_christmas_santa_bells_31f4de94_s107_sx97_sy99_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_merry_christmas_santa_bells.png",
+    "placement": "below",
+    "badge": "Christmas",
+    "category": "holiday"
+  },
+  {
+    "id": "frame_vietnam_women_day_2010",
+    "name": "Mừng Phụ Nữ VN 20/10",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_vietnam_women_day_2010_6cc37b7b_s105_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_vietnam_women_day_2010.png",
+    "placement": "below",
+    "badge": "20/10 Đặc Biệt",
+    "category": "holiday"
+  },
+  {
+    "id": "frame_chiikawa_starlight_party",
+    "name": "Chiikawa Dạ Tiệc Ánh Sao",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_chiikawa_starlight_party_a96b6603_s103_sx101_sy101_ox-1_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_chiikawa_starlight_party.png",
+    "placement": "below",
+    "badge": "Kawaii",
+    "category": "cute"
+  },
+  {
+    "id": "frame_usagi_carrot_crown",
+    "name": "Usagi Hoàng Gia Cà Rốt",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_usagi_carrot_crown_7e3b7133_s104_sx101_sy101_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_usagi_carrot_crown.png",
+    "placement": "below",
+    "badge": "Chiikawa",
+    "category": "cute"
+  },
+  {
+    "id": "frame_shin_chan_sunny_yellow",
+    "name": "Shin Cậu Bé Bút Chì Nắng Vàng",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_shin_chan_sunny_yellow_cedc999e_s115_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_shin_chan_sunny_yellow.png",
+    "placement": "below",
+    "badge": "Hài Hước",
+    "category": "cute"
+  },
+  {
+    "id": "frame_sanrio_pastel_candy_ribbon",
+    "name": "Sanrio Dải Lụa Kẹo Ngọt",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_sanrio_pastel_candy_ribbon_15fc1e04_s110_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_sanrio_pastel_candy_ribbon.png",
+    "placement": "below",
+    "badge": "Sweet",
+    "category": "cute"
+  },
+  {
+    "id": "frame_bear_bunny_boba_good_day",
+    "name": "Gấu & Thỏ Trà Sữa Trân Châu",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_bear_bunny_boba_good_day_3848259d_s110_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_bear_bunny_boba_good_day.png",
+    "placement": "below",
+    "badge": "Good Day",
+    "category": "cute"
+  },
+  {
+    "id": "frame_one_piece_straw_hat_crew",
+    "name": "Băng Hải Tặc Mũ Rơm One Piece",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_one_piece_straw_hat_crew_06c7742e_s108_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_one_piece_straw_hat_crew.png",
+    "placement": "below",
+    "badge": "One Piece",
+    "category": "cyber"
+  },
+  {
+    "id": "frame_winter_bear_puppy_snow",
+    "name": "Gấu Bắc Cực & Chó Tuyết",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_winter_bear_puppy_snow_e3e7047d_s113_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_winter_bear_puppy_snow.png",
+    "placement": "below",
+    "badge": "Mùa Đông",
+    "category": "cute"
+  },
+  {
+    "id": "frame_grizzy_and_the_lemmings",
+    "name": "Grizzy & Bầy Chuột Lemmings",
+    "url": "https://uplocket.io.vn/uploads/frames/ctv/baked_frame_grizzy_and_the_lemmings_f5e939dd_s108_sx100_sy100_ox0_oy0.png",
+    "original_url": "https://uplocket.io.vn/uploads/frames/frame_grizzy_and_the_lemmings.png",
+    "placement": "below",
+    "badge": "Hoạt Hình",
+    "category": "cute"
+  }
+]
